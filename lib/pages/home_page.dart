@@ -164,7 +164,7 @@ class HomePage extends StatelessWidget {
                           Expanded(
                             child: bottomTitles(
                               context,
-                              title: '5',
+                              title: '6',
                               desc: 'PROJECTS',
                               isMobile: true,
                             ),
@@ -198,7 +198,7 @@ class HomePage extends StatelessWidget {
                               ),
                               bottomTitles(
                                 context,
-                                title: '5',
+                                title: '6',
                                 desc: 'PROJECTS',
                               ),
                             ],

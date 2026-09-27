@@ -67,7 +67,7 @@ class AboutPage extends StatelessWidget {
                             ),
                             Expanded(
                               child: StatCard(
-                                number: '5',
+                                number: '6',
                                 label: 'PROJECTS BUILT',
                               ),
                             ),
@@ -101,7 +101,7 @@ class AboutPage extends StatelessWidget {
                           ),
                         ),
                         Expanded(
-                          child: StatCard(number: '5', label: 'PROJECTS BUILT'),
+                          child: StatCard(number: '6', label: 'PROJECTS BUILT'),
                         ),
                         Expanded(
                           child: StatCard(number: '0', label: 'CLIENT'),
@@ -129,7 +129,7 @@ class AboutPage extends StatelessWidget {
                       textIcon: '🎓',
                       title: 'Bachelor of Science in Information Technology',
                       place: 'STI Colleges · SJDM Bulacan',
-                      year: '2022 - Present',
+                      year: '2022 - 2026',
                     ),
                     const Divider(height: 40),
                     DashTitle(title: 'EXPERIENCE'),
@@ -153,7 +153,7 @@ class AboutPage extends StatelessWidget {
                               title:
                                   'Bachelor of Science in Information Technology',
                               place: 'STI Colleges · SJDM Bulacan',
-                              year: '2022 - Present',
+                              year: '2022 - 2026',
                             ),
                           ],
                         ),
@@ -184,6 +184,13 @@ class AboutPage extends StatelessWidget {
     return [
       timelineItem(
         context: context,
+        date: 'AUG 2026 — Present',
+        role: 'IT Instructor',
+        company: 'STI Colleges',
+        isActive: true,
+      ),
+      timelineItem(
+        context: context,
         date: 'DEC 2025 — Present',
         role: 'Flutter Developer Intern',
         company: 'Peddlr Philippines, Inc.',
@@ -211,7 +218,6 @@ class AboutPage extends StatelessWidget {
     ];
   }
 
-  // ── bio section extracted to avoid duplication ──
   Widget _bioSection(
     BuildContext context, {
     required String desc,
@@ -266,8 +272,12 @@ class AboutPage extends StatelessWidget {
             SkillsContainer(title: 'Flutter'),
             SkillsContainer(title: 'Dart'),
             SkillsContainer(title: 'Firebase'),
+            SkillsContainer(title: 'Supabase'),
             SkillsContainer(title: 'REST APIs'),
             SkillsContainer(title: 'Git'),
+            SkillsContainer(title: 'Github'),
+            SkillsContainer(title: 'BitBucket'),
+            SkillsContainer(title: 'CD'),
           ],
         ),
         const SizedBox(height: 20),

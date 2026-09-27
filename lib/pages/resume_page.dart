@@ -174,6 +174,12 @@ class _ResumePageState extends State<ResumePage> {
         _languageItem(language: 'Filipino', level: 5),
         const SizedBox(height: 8),
         _languageItem(language: 'English', level: 3),
+
+        const SizedBox(height: 24),
+        SectionTitle(title: 'Certificates'),
+        _skillBullet('Faculty Certification C# Examination'),
+        _skillBullet('Faculty Certification Database Management Examination'),
+        _skillBullet('AWS Cloud Practitioner'),
       ],
     );
   }
@@ -185,6 +191,16 @@ class _ResumePageState extends State<ResumePage> {
       children: [
         SectionTitle(title: 'Job Experience'),
         const SizedBox(height: 20),
+
+        ExperienceItem(
+          role: 'IT Instructor',
+          company: 'STI Colleges. · Contractual',
+          duration: 'AUG 2026 - Present',
+          bullets: [
+            'Instruct and mentor students in core IT disciplines, including Programming, Database Management, UI/UX Design, and Cloud Technologies.',
+            'Facilitate hands-on laboratory exercises that bridge theoretical concepts with practical, industry-standard software development.',
+          ],
+        ),
 
         ExperienceItem(
           role: 'Flutter Developer Intern',

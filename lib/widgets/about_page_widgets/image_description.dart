@@ -10,10 +10,7 @@ class ImageDescription extends StatelessWidget {
     Future<void> launchURL(String url) async {
       final Uri uri = Uri.parse(url);
       if (await canLaunchUrl(uri)) {
-        await launchUrl(
-          uri,
-          mode: LaunchMode.externalApplication,
-        );
+        await launchUrl(uri, mode: LaunchMode.externalApplication);
       } else {
         debugPrint('Could not launch $url');
       }
@@ -36,7 +33,7 @@ class ImageDescription extends StatelessWidget {
               height: 320,
               width: double.infinity,
               child: Image.asset(
-                'assets/images/portfolio_profile.jpg',
+                'assets/images/gradpic.png',
                 fit: BoxFit.cover,
               ),
             ),
@@ -72,14 +69,17 @@ class ImageDescription extends StatelessWidget {
                       borderColor: colorScheme.outlineVariant,
                       title: 'IG',
                       textColor: colorScheme.onSurfaceVariant,
-                      onTap: () =>launchURL('https://www.instagram.com/emjeyundang/'),
+                      onTap: () =>
+                          launchURL('https://www.instagram.com/emjeyundang/'),
                     ),
                     socialButtons(
                       bgColor: colorScheme.surfaceContainerHigh,
                       borderColor: colorScheme.outlineVariant,
                       title: 'in',
                       textColor: colorScheme.onSurfaceVariant,
-                      onTap: () => launchURL('https://www.linkedin.com/in/mark-jonas-undang-44636b216/'),
+                      onTap: () => launchURL(
+                        'https://www.linkedin.com/in/mark-jonas-undang-44636b216/',
+                      ),
                     ),
                   ],
                 ),

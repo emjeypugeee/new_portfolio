@@ -81,7 +81,7 @@ class ProjectPage extends StatelessWidget {
                         ),
                       ),
                       Text(
-                        '6',
+                        '7',
                         style: TextStyle(
                           color: colorScheme.primary,
                           fontSize: isMobile ? 28 : 40,

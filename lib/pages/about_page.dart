@@ -78,7 +78,7 @@ class AboutPage extends StatelessWidget {
                           spacing: 8,
                           children: [
                             Expanded(
-                              child: StatCard(number: '0', label: 'CLIENT'),
+                              child: StatCard(number: '1', label: 'CLIENT'),
                             ),
                             Expanded(
                               child: StatCard(
@@ -101,10 +101,10 @@ class AboutPage extends StatelessWidget {
                           ),
                         ),
                         Expanded(
-                          child: StatCard(number: '6', label: 'PROJECTS BUILT'),
+                          child: StatCard(number: '7', label: 'PROJECTS BUILT'),
                         ),
                         Expanded(
-                          child: StatCard(number: '0', label: 'CLIENT'),
+                          child: StatCard(number: '1', label: 'CLIENT'),
                         ),
                         Expanded(
                           child: StatCard(
@@ -184,6 +184,13 @@ class AboutPage extends StatelessWidget {
     return [
       timelineItem(
         context: context,
+        date: 'DEC 2026 — Present',
+        role: 'Junior Flutter Developer',
+        company: 'GearWorx · Philippines',
+        isActive: true,
+      ),
+      timelineItem(
+        context: context,
         date: 'AUG 2026 — Present',
         role: 'IT Instructor',
         company: 'STI Colleges',
@@ -194,7 +201,7 @@ class AboutPage extends StatelessWidget {
         date: 'DEC 2025 — Present',
         role: 'Flutter Developer Intern',
         company: 'Peddlr Philippines, Inc.',
-        isActive: true,
+        isActive: false,
       ),
       timelineItem(
         context: context,
@@ -271,13 +278,18 @@ class AboutPage extends StatelessWidget {
           children: const [
             SkillsContainer(title: 'Flutter'),
             SkillsContainer(title: 'Dart'),
+            SkillsContainer(title: 'React'),
+            SkillsContainer(title: 'Typescript'),
             SkillsContainer(title: 'Firebase'),
             SkillsContainer(title: 'Supabase'),
             SkillsContainer(title: 'REST APIs'),
             SkillsContainer(title: 'Git'),
             SkillsContainer(title: 'Github'),
+            SkillsContainer(title: 'GitLab'),
             SkillsContainer(title: 'BitBucket'),
-            SkillsContainer(title: 'CD'),
+            SkillsContainer(title: 'CI/CD'),
+            SkillsContainer(title: 'AWS Cloud Services'),
+            SkillsContainer(title: 'Jira'),
           ],
         ),
         const SizedBox(height: 20),

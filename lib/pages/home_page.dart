@@ -130,7 +130,6 @@ class HomePage extends StatelessWidget {
                             onTap: () => context.go('/project'),
                             isActive: true,
                           ),
-                          CustomButton(title: 'Download CV ↓', isActive: false),
                         ],
                       )
                     else
@@ -142,7 +141,6 @@ class HomePage extends StatelessWidget {
                             onTap: () => context.go('/project'),
                             isActive: true,
                           ),
-                          CustomButton(title: 'Download CV ↓', isActive: false),
                         ],
                       ),
 
@@ -164,7 +162,7 @@ class HomePage extends StatelessWidget {
                           Expanded(
                             child: bottomTitles(
                               context,
-                              title: '6',
+                              title: '7',
                               desc: 'PROJECTS',
                               isMobile: true,
                             ),
@@ -198,7 +196,7 @@ class HomePage extends StatelessWidget {
                               ),
                               bottomTitles(
                                 context,
-                                title: '6',
+                                title: '7',
                                 desc: 'PROJECTS',
                               ),
                             ],
@@ -330,6 +328,7 @@ class HomePage extends StatelessWidget {
                 SkillsContainer(title: 'Figma'),
                 SkillsContainer(title: 'SQLite'),
                 SkillsContainer(title: 'BLoC'),
+                SkillsContainer(title: 'AWS Cloud Services'),
               ],
             )
           else ...[
@@ -351,6 +350,7 @@ class HomePage extends StatelessWidget {
                 SkillsContainer(title: 'Figma'),
                 SkillsContainer(title: 'SQLite'),
                 SkillsContainer(title: 'BLoC'),
+                SkillsContainer(title: 'AWS Cloud Services'),
               ],
             ),
           ],

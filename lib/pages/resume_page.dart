@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:portfolio_v2/widgets/global_widgets/custom_button.dart';
 import 'package:portfolio_v2/widgets/global_widgets/dash_title.dart';
 import 'package:portfolio_v2/widgets/project_page_widgets/hoverable_social_button.dart';
 import 'package:portfolio_v2/widgets/resume_page_widgets/experience_item.dart';
@@ -77,8 +76,6 @@ class _ResumePageState extends State<ResumePage> {
                       ],
                     ),
                   ),
-                  const SizedBox(width: 16),
-                  CustomButton(title: 'Download PDF', isActive: true),
                 ],
               ),
 
@@ -179,7 +176,7 @@ class _ResumePageState extends State<ResumePage> {
         SectionTitle(title: 'Certificates'),
         _skillBullet('Faculty Certification C# Examination'),
         _skillBullet('Faculty Certification Database Management Examination'),
-        _skillBullet('AWS Cloud Practitioner'),
+        _skillBullet('AWS Academy Graduate - Cloud Foundations '),
       ],
     );
   }
@@ -195,7 +192,11 @@ class _ResumePageState extends State<ResumePage> {
           role: 'Junior Flutter Developer',
           company: 'GearWorx. · Freelance',
           duration: 'DEC 2026 - Present',
-          bullets: ['Creating SDK for auspiel'],
+          bullets: [
+            'Architecting and developing the modular Auspiel Flutter SDK with a clean separation between UI components, app configuration, and core services.',
+            'Building a reusable library of customizable UI widgets—including side navigation, confirmation dialogs, buttons, radio groups, and signup flows—to standardize and speed up app development.',
+            'Developing and maintaining a companion test application to validate SDK widgets, state scoping, and cross-platform compatibility across mobile and desktop.',
+          ],
         ),
 
         ExperienceItem(
@@ -211,7 +212,7 @@ class _ResumePageState extends State<ResumePage> {
         ExperienceItem(
           role: 'Flutter Developer Intern',
           company: 'Peddlr Philippines, Inc. · Internship',
-          duration: 'DEC 2025 - Present',
+          duration: 'DEC 2025 - OCT 2026',
           bullets: [
             'Assisted in developing and optimizing core features for POS and inventory management systems.',
             'Implemented state management using BLoC to ensure a scalable, predictable, and maintainable application architecture.',

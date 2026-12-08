@@ -103,6 +103,29 @@ class ProjectPage extends StatelessWidget {
                 cols: webCols,
                 children: [
                   ProjectCard(
+                    title: 'Trackita-Web',
+                    description:
+                        'Web admin portal for Trackita that syncs in real time with the offline-first mobile app, allowing managers to monitor worker attendance, manage shift schedules, and handle payroll on desktop.',
+                    tags: [
+                      'React',
+                      'TypeScript',
+                      'AWS Cognito',
+                      'AWS Amplify',
+                      'AWS DyanamoDB',
+                    ],
+                    webUrl: 'https://trackita.app/',
+                    imagePaths: [
+                      'assets/images/trackita-web/landing_page.png',
+                      'assets/images/trackita-web/dashboard.png',
+                      'assets/images/trackita-web/workers.png',
+                      'assets/images/trackita-web/attendance.png',
+                      'assets/images/trackita-web/add_attendance.png',
+                      'assets/images/trackita-web/payroll.png',
+                      'assets/images/trackita-web/schedule.png',
+                      'assets/images/trackita-web/payroll_management.png',
+                    ],
+                  ),
+                  ProjectCard(
                     title: 'Portfolio',
                     description: 'My personal Portfolio built with Flutter.',
                     tags: ['Flutter', 'Web', 'Dart'],
@@ -140,7 +163,13 @@ class ProjectPage extends StatelessWidget {
                     title: 'TracKita',
                     description:
                         'A workforce management app that works offline-first – attendance tracking, payroll, and employee management made simple.',
-                    tags: ['Flutter', 'BloC', 'Drift', 'SupaBase'],
+                    tags: [
+                      'Flutter',
+                      'BloC',
+                      'Drift',
+                      'AWS Cognito',
+                      'AWS DyanmoDB',
+                    ],
                     imagePaths: [
                       'assets/images/trackita/create.png',
                       'assets/images/trackita/login.png',

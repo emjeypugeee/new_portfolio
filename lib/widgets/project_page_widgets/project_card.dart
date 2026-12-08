@@ -10,6 +10,7 @@ class ProjectCard extends StatefulWidget {
   final int? stars;
   final String? githubUrl;
   final String? playStoreUrl;
+  final String? webUrl;
   final List<String> imagePaths;
 
   const ProjectCard({
@@ -21,6 +22,7 @@ class ProjectCard extends StatefulWidget {
     this.stars,
     this.githubUrl,
     this.playStoreUrl,
+    this.webUrl,
   });
 
   @override
@@ -105,7 +107,7 @@ class _ProjectCardState extends State<ProjectCard> {
                       CustomButton(
                         title: 'GitHub →',
                         color: colorScheme.primary,
-                        isActive: true, 
+                        isActive: true,
                         onTap: () => _launchURL(widget.githubUrl ?? ''),
                       ),
                     if (widget.playStoreUrl != null) ...[
@@ -113,8 +115,18 @@ class _ProjectCardState extends State<ProjectCard> {
                       CustomButton(
                         title: 'Play Store ↗',
                         color: colorScheme.primary,
-                        isActive: false, 
-                        onTap: () {}, 
+                        isActive: false,
+                        onTap: () => _launchURL(widget.playStoreUrl ?? ''),
+                      ),
+                    ],
+
+                    if (widget.webUrl != null) ...[
+                      const SizedBox(width: 10),
+                      CustomButton(
+                        title: 'Web →',
+                        color: colorScheme.primary,
+                        isActive: false,
+                        onTap: () => _launchURL(widget.webUrl ?? ''),
                       ),
                     ],
                   ],

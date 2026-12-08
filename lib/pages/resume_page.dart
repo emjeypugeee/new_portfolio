@@ -191,6 +191,12 @@ class _ResumePageState extends State<ResumePage> {
       children: [
         SectionTitle(title: 'Job Experience'),
         const SizedBox(height: 20),
+        ExperienceItem(
+          role: 'Junior Flutter Developer',
+          company: 'GearWorx. · Freelance',
+          duration: 'DEC 2026 - Present',
+          bullets: ['Creating SDK for auspiel'],
+        ),
 
         ExperienceItem(
           role: 'IT Instructor',

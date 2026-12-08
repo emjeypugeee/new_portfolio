@@ -14,7 +14,7 @@ class MainApp extends StatelessWidget {
     return MaterialApp.router(
       routerConfig: AppRouter.router,
       debugShowCheckedModeBanner: false,
-      theme: AppTheme.appTheme
+      theme: AppTheme.appTheme,
     );
   }
 }
